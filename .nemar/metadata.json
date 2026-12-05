@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Noguchi, Yasuki": {
+      "orcid": "0000-0002-8367-0274"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/YD7PPU",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-026-73553-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1111/psyp.14041",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001136",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001136",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG dataset for audio-visual fission and fusion illusions",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "14.76 GB (30 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from 29 participants acquired in the context of audio-visual fission and fusion illusions, in which perception of the number of visual flashes is altered by concurrent auditory stimuli. The dataset is a signal-identical BIDS conversion of the original Harvard Dataverse release, containing about 21.7 hours of BDF recordings sampled at 2048 Hz on a Biosemi system.",
+  "methods_description": "EEG was recorded with a Biosemi system at a 2048 Hz sampling rate and stored as BDF files. The BIDS conversion copied the files unmodified, anonymising only the header date, patient and recording fields.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "audio-visual illusion"
+    },
+    {
+      "term": "fission illusion"
+    },
+    {
+      "term": "fusion illusion"
+    },
+    {
+      "term": "multisensory integration"
+    }
+  ],
+  "source_hash": "f855ba14593e7c252b19f168dbb2019374afaa12dc0bde46ae98532255789f44"
+}

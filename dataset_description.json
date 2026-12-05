@@ -1,0 +1,25 @@
+{
+  "Name": "EEG dataset for audio-visual fission and fusion illusions",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Noguchi, Yasuki"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/YD7PPU",
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/dvn/yd7ppu"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41467-026-73553-8",
+    "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/dvn/yd7ppu",
+    "https://doi.org/10.1111/psyp.14041"
+  ],
+  "EthicsApprovals": [
+    "All participants (or their legal guardian/next of kin) provided written informed consent, and all procedures were approved by the University of Bucharest Ethics Committee for Research. All procedures were approved by the institutional review board of the Hebrew University of Jerusalem, and participants provided informed consent."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

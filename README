@@ -1,0 +1,37 @@
+# EEG dataset for audio-visual fission and fusion illusions
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: EEG dataset for audio-visual fission and fusion illusions. This deposit contains 29 participant(s); 29 EEG recording(s); task(s): recording. Source record: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/dvn/yd7ppu.
+EEG data of 29 subjects
+
+This BIDS dataset contains 29 recordings (29 BDF) from 29 subject labels, 21.7 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Noguchi, Yasuki. "EEG dataset for audio-visual fission and fusion illusions". https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/dvn/yd7ppu. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: EEG dataset for audio-visual fission and fusion illusions, https://doi.org/10.7910/DVN/YD7PPU (CC0-1.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1038/s41467-026-73553-8
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 2048.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: All participants (or their legal guardian/next of kin) provided written informed consent, and all procedures were approved by the University of Bucharest Ethics Committee for Research. All procedures were approved by the institutional review board of the Hebrew University of Jerusalem, and participants provided informed consent.
+
+## At a glance
+
+- 29 participant(s); 29 EEG recording(s); task(s): recording; device (sidecar): Biosemi; sampling 2048.0 Hz (conversion is signal-identical; details in Conversion above).

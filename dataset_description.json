@@ -4,22 +4,25 @@
   "DatasetType": "raw",
   "License": "CC0-1.0",
   "Authors": [
-    "Noguchi, Yasuki"
+    "Yasuki Noguchi"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.7910/DVN/YD7PPU",
-      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/dvn/yd7ppu"
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/dvn/yd7ppu",
+      "Version": "1.0"
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1038/s41467-026-73553-8",
+    "https://doi.org/10.1111/psyp.14041",
     "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/dvn/yd7ppu",
-    "https://doi.org/10.1111/psyp.14041"
+    "https://doi.org/10.7910/DVN/YD7PPU",
+    "https://doi.org/10.1038/s41467-026-73553-8"
   ],
   "EthicsApprovals": [
-    "All participants (or their legal guardian/next of kin) provided written informed consent, and all procedures were approved by the University of Bucharest Ethics Committee for Research. All procedures were approved by the institutional review board of the Hebrew University of Jerusalem, and participants provided informed consent."
+    "The nature of the study was explained to each participant and informed consent was then obtained. All experiments conformed to the guidelines and regulations of the ethics committee at Kobe University, Japan.",
+    "All procedures were approved by the ethics committee of Kobe University, Japan, and participants provided informed consent."
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite the Harvard Dataverse v1.0 dataset (Noguchi, 2022, \"EEG dataset for audio-visual fission and fusion illusions\", https://doi.org/10.7910/DVN/YD7PPU) and the associated article: Noguchi, Y. (2022). Individual differences in beta frequency correlate with the audio-visual fusion illusion. Psychophysiology, 59(8), e14041 (https://doi.org/10.1111/psyp.14041)."
 }

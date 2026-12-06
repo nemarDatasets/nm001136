@@ -1,3 +1,9 @@
+1.0.3 2026-12-06
+  - Replaced cross-cohort ethics text in EthicsApprovals with the exact verbatim Kobe University ethics statements for this 29-participant cohort from Noguchi (2022, Sec. 2.1) and Karvat et al. (2026, Dataset IV).
+  - Renamed placeholder task-recording to task-fissionfusion across all 29 participants, *_scans.tsv, and sidecars.
+  - Added full trigger code Levels (241-254 corresponding to 32753-32766 in upstream readme_EEGdata.txt, plus 8.3 ms stimulus offset) to task-fissionfusion_events.json, populated BioSemi ActiveTwo / 2048 Hz / 417 Hz / 60 Hz Kobe mains metadata across all 29 *_eeg.json sidecars, pinned SourceDatasets Version='1.0', and added CC0-1.0 LICENSE.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-06
   - events.tsv: 43893 event rows added from the recordings' own markers/annotations (existing rows unchanged) (enrich_events).
   - events.json: column descriptions added (enrich_events).

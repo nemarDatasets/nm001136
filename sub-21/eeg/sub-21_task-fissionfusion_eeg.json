@@ -1,0 +1,26 @@
+{
+  "TaskName": "fissionfusion",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 2048.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2883.99951171875,
+  "RecordingType": "continuous",
+  "EEGReference": "CMS/DRL",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "32-channel BioSemi ActiveTwo 10-20 montage (A1-A32)",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Audio-visual sound-induced flash illusion task (fission and fusion illusions): participants fixated centrally while 0-2 peripheral visual flashes (left or right visual field, 50 ms SOA) were paired with 0-2 auditory beeps (4000 Hz, 8 ms, 50 ms SOA; 8.3 ms trigger-to-stimulus offset) across 14 trial types, and reported the perceived number of flashes (0, 1, or 2) while ignoring beeps.",
+  "ManufacturersModelName": "ActiveTwo",
+  "HardwareFilters": {
+    "LowPassFilter": {
+      "CutoffHz": 417.0,
+      "Description": "BioSemi ActiveTwo analog/decimation low-pass filter at 2048 Hz sampling rate (417 Hz)"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the BioSemi Status trigger transition measured from the start of the BDF recording. Per upstream readme_EEGdata.txt, physical stimulus onset occurs 8.3 ms after the trigger.",
+    "Units": "s"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event in seconds (0 indicates an impulse trigger transition).",
+    "Units": "s"
+  },
+  "sample": {
+    "LongName": "Event sample",
+    "Description": "Zero-based sample index in the 2048 Hz BDF recording at which the BioSemi Status trigger changed."
+  },
+  "value": {
+    "LongName": "BioSemi Status trigger code (bits 1-8)",
+    "Description": "Low-byte integer code (bits 1-8, i.e., code & 0xFF) read from the BioSemi Status channel. Upstream readme_EEGdata.txt lists the 15-bit words 32753-32766 (high byte 0x7F = 32512 constant across the session, corresponding to low-byte values 241-254 below; 8.3 ms offset from trigger to stimulus onset).",
+    "Levels": {
+      "240": "not documented upstream (BioSemi Status baseline/reset transition, 32752 & 0xFF)",
+      "241": "1B: 0 flashes, 1 auditory beep (readme_EEGdata.txt code 32753)",
+      "242": "2B: 0 flashes, 2 auditory beeps (readme_EEGdata.txt code 32754)",
+      "243": "1F2B (left visual field): 1 flash + 2 beeps, audio-visual fission illusion condition (readme_EEGdata.txt code 32755)",
+      "244": "1F0B (left visual field): 1 flash + 0 beeps (readme_EEGdata.txt code 32756)",
+      "245": "2F0B (left visual field): 2 flashes + 0 beeps (readme_EEGdata.txt code 32757)",
+      "246": "2F2B (left visual field): 2 flashes + 2 beeps (readme_EEGdata.txt code 32758)",
+      "247": "1F2B (right visual field): 1 flash + 2 beeps, audio-visual fission illusion condition (readme_EEGdata.txt code 32759)",
+      "248": "1F1B (left visual field): 1 flash + 1 beep (readme_EEGdata.txt code 32760)",
+      "249": "2F1B (left visual field): 2 flashes + 1 beep, audio-visual fusion illusion condition (readme_EEGdata.txt code 32761)",
+      "250": "1F0B (right visual field): 1 flash + 0 beeps (readme_EEGdata.txt code 32762)",
+      "251": "2F0B (right visual field): 2 flashes + 0 beeps (readme_EEGdata.txt code 32763)",
+      "252": "1F1B (right visual field): 1 flash + 1 beep (readme_EEGdata.txt code 32764)",
+      "253": "2F1B (right visual field): 2 flashes + 1 beep, audio-visual fusion illusion condition (readme_EEGdata.txt code 32765)",
+      "254": "2F2B (right visual field): 2 flashes + 2 beeps (readme_EEGdata.txt code 32766)",
+      "255": "not documented upstream (BioSemi Status boundary/session code, 32767 & 0xFF)"
+    }
+  }
+}

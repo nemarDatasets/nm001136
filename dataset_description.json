@@ -20,6 +20,6 @@
   "EthicsApprovals": [
     "All participants (or their legal guardian/next of kin) provided written informed consent, and all procedures were approved by the University of Bucharest Ethics Committee for Research. All procedures were approved by the institutional review board of the Hebrew University of Jerusalem, and participants provided informed consent."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

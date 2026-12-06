@@ -1,11 +1,36 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "EEG dataset for audio-visual fission and fusion illusions",
+  "description": "Raw EEG recordings from 29 participants collected in the context of audio-visual fission and fusion illusions, in which perception of the number of flashes or beeps is altered by concurrent stimuli in the other modality. The data are a signal-identical BIDS conversion of the original Harvard Dataverse release (Noguchi, 2022) and were recorded with a Biosemi system at 2048 Hz (29 BDF recordings, about 21.7 hours in total). The associated publication (Noguchi, 2022, Psychophysiology, doi:10.1111/psyp.14041) reports on the audio-visual fusion illusion.",
+  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 2048 Hz. BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised. Stimulus files, analysis code and derived data were excluded.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Noguchi, Yasuki": {
       "orcid": "0000-0002-8367-0274"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "audio-visual illusion"
+    },
+    {
+      "term": "fission illusion"
+    },
+    {
+      "term": "fusion illusion"
+    },
+    {
+      "term": "multisensory integration"
+    },
+    {
+      "term": "beta oscillations"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/YD7PPU",
@@ -33,14 +58,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG dataset for audio-visual fission and fusion illusions",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "14.76 GB (30 files)"
   ],
@@ -50,24 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Raw EEG recordings from 29 participants acquired in the context of audio-visual fission and fusion illusions, in which perception of the number of visual flashes is altered by concurrent auditory stimuli. The dataset is a signal-identical BIDS conversion of the original Harvard Dataverse release, containing about 21.7 hours of BDF recordings sampled at 2048 Hz on a Biosemi system.",
-  "methods_description": "EEG was recorded with a Biosemi system at a 2048 Hz sampling rate and stored as BDF files. The BIDS conversion copied the files unmodified, anonymising only the header date, patient and recording fields.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "audio-visual illusion"
-    },
-    {
-      "term": "fission illusion"
-    },
-    {
-      "term": "fusion illusion"
-    },
-    {
-      "term": "multisensory integration"
-    }
-  ],
-  "source_hash": "f855ba14593e7c252b19f168dbb2019374afaa12dc0bde46ae98532255789f44"
+  "source_hash": "bf6a8c0a51251f02a5281c0d1ff5506430d6be0c31e49f518de857a33a0b9b14"
 }

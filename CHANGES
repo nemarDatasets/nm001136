@@ -1,3 +1,7 @@
+1.0.4 2026-12-06
+  - Omitted EthicsApprovals in dataset_description.json and documented the exact Section 2.1 ethics/consent text from Noguchi (2022, doi:10.1111/psyp.14041) in README without combining statements from external re-analyses.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-06
   - Replaced cross-cohort ethics text in EthicsApprovals with the exact verbatim Kobe University ethics statements for this 29-participant cohort from Noguchi (2022, Sec. 2.1) and Karvat et al. (2026, Dataset IV).
   - Renamed placeholder task-recording to task-fissionfusion across all 29 participants, *_scans.tsv, and sidecars.

@@ -2,12 +2,15 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEG dataset for audio-visual fission and fusion illusions",
-  "description": "Raw EEG recordings from 29 participants collected in the context of audio-visual fission and fusion illusions, in which perception of the number of flashes or beeps is altered by concurrent stimuli in the other modality. The data are a signal-identical BIDS conversion of the original Harvard Dataverse release (Noguchi, 2022) and were recorded with a Biosemi system at 2048 Hz (29 BDF recordings, about 21.7 hours in total). The associated publication (Noguchi, 2022, Psychophysiology, doi:10.1111/psyp.14041) reports on the audio-visual fusion illusion.",
-  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 2048 Hz. BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised. Stimulus files, analysis code and derived data were excluded.",
+  "description": "BIDS-formatted raw EEG recordings from 29 healthy adults performing an audio-visual fission and fusion illusion task. Participants viewed 0-2 peripheral flashes paired with 0-2 auditory beeps and reported the number of flashes they perceived. Data were recorded with a 32-channel BioSemi ActiveTwo system at 2048 Hz. The dataset supports study of individual differences in neural oscillations and multisensory integration.",
+  "methods_description": "EEG was recorded at 2048 Hz with a 32-channel BioSemi ActiveTwo system. Participants fixated centrally while 0-2 peripheral white flashes (50 ms SOA) were paired with 0-2 auditory beeps (4000 Hz, 8 ms, 50 ms SOA). They reported the perceived number of flashes. There were 14 stimulus trial types with 54 trials per condition per participant, and trigger codes were recorded on the Status channel.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
     "Noguchi, Yasuki": {
+      "orcid": "0000-0002-8367-0274"
+    },
+    "Yasuki Noguchi": {
       "orcid": "0000-0002-8367-0274"
     }
   },
@@ -29,6 +32,18 @@
     },
     {
       "term": "beta oscillations"
+    },
+    {
+      "term": "sound-induced flash illusion"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "BioSemi"
+    },
+    {
+      "term": "perception"
     }
   ],
   "related_identifiers": [
@@ -72,5 +87,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bf6a8c0a51251f02a5281c0d1ff5506430d6be0c31e49f518de857a33a0b9b14"
+  "source_hash": "7438bddce2840aca2145ac58a3480b2a98aff925cf2e8721bfacbfbaf9016c82"
 }

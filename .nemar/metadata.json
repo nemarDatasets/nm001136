@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEG dataset for audio-visual fission and fusion illusions",
-  "description": "BIDS conversion of raw 32-channel BioSemi EEG recordings from 29 healthy adults performing an audio-visual fission and fusion illusion task. Participants viewed 0-2 peripheral flashes paired with 0-2 auditory beeps and reported the number of flashes they perceived. The data accompany a study of individual differences in beta-frequency activity and the audio-visual fusion illusion.",
-  "methods_description": "EEG was recorded with a 32-channel BioSemi ActiveTwo system at 2048 Hz. Peripheral white flashes (12.5 deg left or right, 50 ms SOA) were paired with 4000 Hz, 8 ms beeps (50 ms SOA). Participants fixated centrally and reported the perceived number of flashes (0, 1, or 2). There were 14 stimulus trial types, each with 54 trials per participant, and triggers were recorded on the BioSemi Status channel.",
+  "description": "EEG recordings from 29 healthy adults performing an audio-visual illusion task in which 0-2 peripheral visual flashes were paired with 0-2 auditory beeps. Participants reported the number of flashes they perceived, which elicited fission and fusion illusions. Data were recorded with a 32-channel BioSemi ActiveTwo system at 2048 Hz and converted to BIDS from the original Harvard Dataverse deposit.",
+  "methods_description": "Continuous EEG was recorded at 2048 Hz with a 32-channel BioSemi ActiveTwo system. Participants fixated centrally while 0-2 white flashes (12.5 deg left or right, 50 ms SOA) were paired with 0-2 auditory beeps (4000 Hz, 8 ms, 50 ms SOA). They reported the perceived number of flashes (0, 1 or 2). Fourteen stimulus trial types were coded via BioSemi Status trigger words, with an 8.3 ms offset between trigger and physical stimulus onset.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,19 +22,19 @@
       "term": "audio-visual integration"
     },
     {
-      "term": "fission illusion"
-    },
-    {
       "term": "fusion illusion"
     },
     {
-      "term": "beta oscillations"
+      "term": "fission illusion"
+    },
+    {
+      "term": "sound-induced flash illusion"
     },
     {
       "term": "multisensory perception"
     },
     {
-      "term": "sound-induced flash illusion"
+      "term": "beta oscillations"
     }
   ],
   "related_identifiers": [
@@ -73,5 +73,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1c2d998fc8b11449a1e54800fc2ec3db8ecaa35339d37276e9b90c0bfa84cac9"
+  "source_hash": "0e1caf8731aafd593f6e8c20f289e92ee7b9ea817546d41a530069f6394dd46e"
 }

@@ -21,6 +21,8 @@ The `*_events.tsv` files contain the `43,893` BioSemi `Status` trigger transitio
 
 Each recording has 33 BIDS channels (32 BioSemi EEG electrodes `A1`–`A32` plus the `Status` trigger channel).
 
+An automated signal quality-control summary of the 29 recordings is in `derivatives/neuralreport/` (`report.html`, `summary.json`).
+
 ## Source, citation, licence, and ethics (`2026-12-06`)
 
 - **Upstream dataset (`SourceDatasets`):** Yasuki Noguchi (2022). *EEG dataset for audio-visual fission and fusion illusions* (`Version 1.0`). Harvard Dataverse, `https://doi.org/10.7910/DVN/YD7PPU` (`https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/dvn/yd7ppu`).

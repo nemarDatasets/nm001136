@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEG dataset for audio-visual fission and fusion illusions",
-  "description": "This dataset contains raw 32-channel BioSemi EEG recordings from 29 healthy adults performing an audio-visual task in which 0-2 peripheral flashes were paired with 0-2 auditory beeps, inducing fission and fusion illusions. Participants reported the number of perceived flashes while ignoring the beeps. The data are a BIDS conversion of the original Harvard Dataverse deposit and accompany a study of individual differences in beta frequency and the fusion illusion.",
-  "methods_description": "EEG was recorded at 2048 Hz with a 32-channel BioSemi ActiveTwo system. Participants fixated centrally while white flashes (12.5 deg left or right, 50 ms SOA) were paired with 4000 Hz, 8 ms beeps (50 ms SOA). They reported the perceived number of flashes (0, 1, or 2). There were 14 stimulus trial types with 54 trials per condition per participant. Triggers were recorded on the BioSemi Status channel, with an 8.3 ms offset between trigger and physical stimulus onset.",
+  "description": "This dataset provides raw 32-channel BioSemi EEG recordings from 29 healthy adults performing an audio-visual task designed to elicit fission and fusion illusions. Participants viewed 0-2 peripheral flashes paired with 0-2 auditory beeps and reported the number of flashes they perceived. The data are a BIDS conversion of the original Harvard Dataverse deposit and accompany a study of individual differences in beta frequency and the fusion illusion.",
+  "methods_description": "EEG was recorded with a 32-channel BioSemi ActiveTwo system at 2048 Hz. Participants fixated centrally while white flashes (12.5 deg left or right, 50 ms SOA) were paired with 4000 Hz, 8 ms auditory beeps (50 ms SOA). They reported the perceived number of flashes (0, 1, or 2) and ignored the beeps. There were 14 stimulus trial types with 54 trials per condition per participant, and trigger codes were read from the BioSemi Status channel.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,7 @@
       "term": "EEG"
     },
     {
-      "term": "audio-visual illusion"
+      "term": "audio-visual integration"
     },
     {
       "term": "fission illusion"
@@ -28,16 +28,16 @@
       "term": "fusion illusion"
     },
     {
-      "term": "multisensory integration"
+      "term": "beta oscillations"
     },
     {
-      "term": "beta oscillations"
+      "term": "multisensory integration"
     },
     {
       "term": "sound-induced flash illusion"
     },
     {
-      "term": "visual perception"
+      "term": "BioSemi"
     }
   ],
   "related_identifiers": [
@@ -72,9 +72,11 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e6361431b7c65dc5d50b4fa6c4d5557b48526858726c22658ab045d5039d2d53"
+  "source_hash": "058974083875a1a82e10d4f2d9d422c968ffafa68a5bb9c27109b620ae095979"
 }

@@ -19,5 +19,6 @@
     "https://doi.org/10.7910/DVN/YD7PPU"
   ],
   "Version": "1.0.8",
-  "HowToAcknowledge": "Please cite the Harvard Dataverse v1.0 dataset (Noguchi, 2022, \"EEG dataset for audio-visual fission and fusion illusions\", https://doi.org/10.7910/DVN/YD7PPU) and the associated article: Noguchi, Y. (2022). Individual differences in beta frequency correlate with the audio-visual fusion illusion. Psychophysiology, 59(8), e14041 (https://doi.org/10.1111/psyp.14041)."
+  "HowToAcknowledge": "Please cite the Harvard Dataverse v1.0 dataset (Noguchi, 2022, \"EEG dataset for audio-visual fission and fusion illusions\", https://doi.org/10.7910/DVN/YD7PPU) and the associated article: Noguchi, Y. (2022). Individual differences in beta frequency correlate with the audio-visual fusion illusion. Psychophysiology, 59(8), e14041 (https://doi.org/10.1111/psyp.14041).",
+  "DatasetDOI": "10.82901/nemar.nm001136"
 }
